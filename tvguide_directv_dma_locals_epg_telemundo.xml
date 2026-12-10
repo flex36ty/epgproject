@@ -5,230 +5,6 @@
     <display-name>TELMUN</display-name>
     <icon src="https://www.tvguide.com/a/img/catalog/provider/8/4/8-f19e968270491b915cfc43350ff0ad93.png" />
   </channel>
-  <programme start="20261209003000 -0500" stop="20261209013000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">Leyla</title>
-    <sub-title lang="en">Un pacto de silencio</sub-title>
-    <date>2026</date>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002552438/web</url>
-  </programme>
-  <programme start="20261209013000 -0500" stop="20261209020000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">Caso cerrado</title>
-    <sub-title lang="en">Verdad o mentira</sub-title>
-    <desc lang="en">Unos padres no saben qué hacer, si decirle la verdad a su hijo y que viva intensamente el tiempo que le queda de vida, o que nunca sepa que sufre de una enfermedad pulmonar degenerativa.</desc>
-    <date>2023</date>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002549425/web</url>
-  </programme>
-  <programme start="20261209020000 -0500" stop="20261209030000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">En casa con Telemundo</title>
-    <sub-title lang="en">En casa con Telemundo</sub-title>
-    <desc lang="en">Una entretenida mezcla de las noticias del entretenimiento, exclusivas con estrellas de la música, el cine y la televisión, presentaciones en vivo, y el estilo de vida de los famosos.</desc>
-    <date>2026</date>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002552442/web</url>
-  </programme>
-  <programme start="20261209030000 -0500" stop="20261209040000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">En casa con Telemundo</title>
-    <sub-title lang="en">En casa con Telemundo</sub-title>
-    <desc lang="en">Una entretenida mezcla de las noticias del entretenimiento, exclusivas con estrellas de la música, el cine y la televisión, presentaciones en vivo, y el estilo de vida de los famosos.</desc>
-    <date>2026</date>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002552443/web</url>
-  </programme>
-  <programme start="20261209040000 -0500" stop="20261209050000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">La mesa caliente</title>
-    <sub-title lang="en">La mesa caliente</sub-title>
-    <desc lang="en">Un equipo de mujeres audaces y empoderadas, debate desde diversas perspectivas sobre el entretenimiento, los temas más candentes y controversiales que afectan a la comunidad latina en EE.UU.</desc>
-    <date>2026</date>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002552447/web</url>
-  </programme>
-  <programme start="20261209050000 -0500" stop="20261209053000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">Caso cerrado</title>
-    <sub-title lang="en">Contrabando de pasto</sub-title>
-    <desc lang="en">Conni quiere divorciarse de Alejandro, lo culpa tras haber estado presa durante seis meses por tráfico de marihuana, la detienen por posesión de droga en su automóvil y ella no sabía.</desc>
-    <date>2024</date>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9000732377/web</url>
-  </programme>
-  <programme start="20261209053000 -0500" stop="20261209060000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">Noticias Telemundo en la noche</title>
-    <sub-title lang="en">Noticias Telemundo en la noche</sub-title>
-    <desc lang="en">Noticias Telemundo en la Noche presenta las últimas noticias de Estados Unidos y el mundo. Arantxa Loizaga trae la información más relevante de todo lo que necesita saber al final del día.</desc>
-    <date>2020</date>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9000092613/web</url>
-  </programme>
-  <programme start="20261209060000 -0500" stop="20261209070000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">Al Rojo Vivo</title>
-    <sub-title lang="en">Al Rojo Vivo 12-08</sub-title>
-    <desc lang="en">Al Rojo Vivo es una de las revistas de noticias que define la agenda de la televisión en español en el EE. UU y ofrece historias nunca antes vistas que cautivan al público hispano y las presenta en un...</desc>
-    <date>2026</date>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002552463/web</url>
-  </programme>
-  <programme start="20261209070000 -0500" stop="20261209080000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">Noticias Telemundo Ahora</title>
-    <sub-title lang="en">Noticias Telemundo Ahora</sub-title>
-    <desc lang="en">Las noticias más recientes y las historias más importantes para la comunidad latina.</desc>
-    <date>2024</date>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9001206507/web</url>
-  </programme>
-  <programme start="20261209080000 -0500" stop="20261209113000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">Hoy Día</title>
-    <sub-title lang="en">Hoy Día</sub-title>
-    <desc lang="en">El show de las mañanas que ofrece más entretenimiento y diversión, con contenido positivo, útil e inspirador, pero sin dejar de lado los titulares y noticias que la comunidad hispana en Estados Unidos...</desc>
-    <date>2021</date>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9000092955/web</url>
-  </programme>
-  <programme start="20261209113000 -0500" stop="20261209120000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">Reina de corazones</title>
-    <desc lang="en">Una historia en un mundo de juegos, apuestas y secretos perversos, en la que el amor deberá someterse a muchas pruebas y obstáculos, incluso a la de atravesar las intrincadas barreras de la memoria.</desc>
-    <category lang="en">Drama</category>
-    <category lang="en">Romance</category>
-    <date>2014</date>
-    <icon src="https://www.tvguide.com/a/img/catalog/provider/2/13/2-f10015882099e57d0e0f694fe0c4f7ef.jpg" />
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002200896/web</url>
-  </programme>
-  <programme start="20261209120000 -0500" stop="20261209123000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">Santa Diabla</title>
-    <sub-title lang="en">Santa Diabla</sub-title>
-    <desc lang="en">from Miami, Fort Lauderdale, Florida</desc>
-    <date>2013</date>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9000090424/web</url>
-  </programme>
-  <programme start="20261209123000 -0500" stop="20261209130000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">Noticias Telemundo Mediodía</title>
-    <sub-title lang="en">Noticias Telemundo Mediodía</sub-title>
-    <desc lang="en">Un informativo con un estilo único de narrar noticias, de una manera atractiva. Se presentan historias locales y nacionales, desde diferentes ángulos de los acontecimientos, y entrevistas.</desc>
-    <date>2018</date>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9000091793/web</url>
-  </programme>
-  <programme start="20261209130000 -0500" stop="20261209140000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">En casa con Telemundo</title>
-    <sub-title lang="en">En casa con Telemundo</sub-title>
-    <desc lang="en">Una entretenida mezcla de las noticias del entretenimiento, exclusivas con estrellas de la música, el cine y la televisión, presentaciones en vivo, y el estilo de vida de los famosos.</desc>
-    <date>2026</date>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002552444/web</url>
-  </programme>
-  <programme start="20261209140000 -0500" stop="20261209150000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">En casa con Telemundo</title>
-    <sub-title lang="en">En casa con Telemundo</sub-title>
-    <desc lang="en">Una entretenida mezcla de las noticias del entretenimiento, exclusivas con estrellas de la música, el cine y la televisión, presentaciones en vivo, y el estilo de vida de los famosos.</desc>
-    <date>2026</date>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002552445/web</url>
-  </programme>
-  <programme start="20261209150000 -0500" stop="20261209160000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">La mesa caliente</title>
-    <sub-title lang="en">La mesa caliente</sub-title>
-    <desc lang="en">Un equipo de mujeres audaces y empoderadas, debate desde diversas perspectivas sobre el entretenimiento, los temas más candentes y controversiales que afectan a la comunidad latina en EE.UU.</desc>
-    <date>2026</date>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002552448/web</url>
-  </programme>
-  <programme start="20261209160000 -0500" stop="20261209170000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">Al Rojo Vivo</title>
-    <sub-title lang="en">Al Rojo Vivo 12-09</sub-title>
-    <desc lang="en">Al Rojo Vivo es una de las revistas de noticias que define la agenda de la televisión en español en el EE. UU y ofrece historias nunca antes vistas que cautivan al público hispano y las presenta en un...</desc>
-    <date>2026</date>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002552464/web</url>
-  </programme>
-  <programme start="20261209170000 -0500" stop="20261209180000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">En casa con Telemundo</title>
-    <sub-title lang="en">En casa con Telemundo</sub-title>
-    <desc lang="en">Una entretenida mezcla de las noticias del entretenimiento, exclusivas con estrellas de la música, el cine y la televisión, presentaciones en vivo, y el estilo de vida de los famosos.</desc>
-    <date>2026</date>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002552445/web</url>
-  </programme>
-  <programme start="20261209180000 -0500" stop="20261209183000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">Noticias Telemundo Mediodía</title>
-    <sub-title lang="en">Noticias Telemundo Mediodía</sub-title>
-    <desc lang="en">Un informativo con un estilo único de narrar noticias, de una manera atractiva. Se presentan historias locales y nacionales, desde diferentes ángulos de los acontecimientos, y entrevistas.</desc>
-    <date>2018</date>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9000091793/web</url>
-  </programme>
-  <programme start="20261209183000 -0500" stop="20261209190000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">Noticias Telemundo</title>
-    <sub-title lang="en">Noticias Telemundo</sub-title>
-    <desc lang="en">Julio Vaqueiro presenta Edición Noticias Telemundo, la fuente de información más confiable de la comunidad hispana en Estados Unidos, sus corresponsales ofrecen las últimas noticias y entrevistas.</desc>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9000088394/web</url>
-  </programme>
-  <programme start="20261209190000 -0500" stop="20261209210000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">Exatlon Estados Unidos</title>
-    <sub-title lang="en">Season 11 Episode 2</sub-title>
-    <desc lang="en">Un reality show de supervivencia deportiva extrema, en el que dos equipos luchan como héroes  y se enfrentan en diferentes desafíos en varias ciudades de los Estados Unidos y pondrán a prueba todas su...</desc>
-    <category lang="en">Action &amp; Adventure</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Game Show</category>
-    <category lang="en">Game-Show</category>
-    <category lang="en">Reality</category>
-    <category lang="en">Reality-TV</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sport</category>
-    <episode-num system="xmltv_ns">10.1.</episode-num>
-    <episode-num system="onscreen">S11E02</episode-num>
-    <date>2026</date>
-    <icon src="https://www.tvguide.com/a/img/catalog/provider/2/2/2-8a83837554e4b203346d939bb8b77ab7.jpg" />
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002552474/web</url>
-  </programme>
-  <programme start="20261209210000 -0500" stop="20261209220000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">Sin Senos Sí Hay Paraíso</title>
-    <sub-title lang="en">Propuesta dolorosa</sub-title>
-    <desc lang="en">Continuación de una historia polémica en la que una joven que se encargara de demostrar que no es necesario someterse a una cirugía plástica, ni recurrir al dinero fácil, para triunfar y poder sacar a...</desc>
-    <category lang="en">Action &amp; Adventure</category>
-    <category lang="en">Action</category>
-    <category lang="en">Suspense</category>
-    <category lang="en">Crime</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Romance</category>
-    <episode-num system="xmltv_ns">3.14.</episode-num>
-    <episode-num system="onscreen">S04E15</episode-num>
-    <date>2026</date>
-    <icon src="https://www.tvguide.com/a/img/catalog/provider/2/2/2-5de0f07dde20c675515c67ea6a6677a3.jpg" />
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002553956/web</url>
-  </programme>
-  <programme start="20261209220000 -0500" stop="20261209230000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">Leyla</title>
-    <sub-title lang="en">Una confesión bizarra</sub-title>
-    <date>2026</date>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002553951/web</url>
-  </programme>
-  <programme start="20261209230000 -0500" stop="20261209233500 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">Noticias Telemundo</title>
-    <sub-title lang="en">Noticias Telemundo</sub-title>
-    <desc lang="en">Julio Vaqueiro presenta Edición Noticias Telemundo, la fuente de información más confiable de la comunidad hispana en Estados Unidos, sus corresponsales ofrecen las últimas noticias y entrevistas.</desc>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9000088394/web</url>
-  </programme>
-  <programme start="20261209233500 -0500" stop="20261210000000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">Noticias Telemundo en la noche</title>
-    <sub-title lang="en">Noticias Telemundo en la noche</sub-title>
-    <desc lang="en">Noticias Telemundo en la Noche presenta las últimas noticias de Estados Unidos y el mundo. Arantxa Loizaga trae la información más relevante de todo lo que necesita saber al final del día.</desc>
-    <date>2020</date>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9000092613/web</url>
-  </programme>
-  <programme start="20261210000000 -0500" stop="20261210003000 -0500" channel="tvguide.9200011927.telemundo">
-    <title lang="en">El Pelotazo</title>
-    <sub-title lang="en">Season 1 Episode 635</sub-title>
-    <desc lang="en">La nueva y refrescante apuesta de Telemundo Deportes: cobertura completa de los mejores eventos, invitados y mucha polémica; el seguimiento detallado de equipos, jugadores y partidos más destacados.</desc>
-    <date>2026</date>
-    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002553950/web</url>
-  </programme>
   <programme start="20261210003000 -0500" stop="20261210013000 -0500" channel="tvguide.9200011927.telemundo">
     <title lang="en">Leyla</title>
     <sub-title lang="en">Una confesión bizarra</sub-title>
@@ -680,5 +456,223 @@
     <sub-title lang="en">Part 3</sub-title>
     <date>2026</date>
     <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002572052/web</url>
+  </programme>
+  <programme start="20261212020000 -0500" stop="20261212030000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">En casa con Telemundo</title>
+    <sub-title lang="en">En casa con Telemundo</sub-title>
+    <desc lang="en">Una entretenida mezcla de las noticias del entretenimiento, exclusivas con estrellas de la música, el cine y la televisión, presentaciones en vivo, y el estilo de vida de los famosos.</desc>
+    <date>2026</date>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002568869/web</url>
+  </programme>
+  <programme start="20261212030000 -0500" stop="20261212040000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">En casa con Telemundo</title>
+    <sub-title lang="en">En casa con Telemundo</sub-title>
+    <desc lang="en">Una entretenida mezcla de las noticias del entretenimiento, exclusivas con estrellas de la música, el cine y la televisión, presentaciones en vivo, y el estilo de vida de los famosos.</desc>
+    <date>2026</date>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002568870/web</url>
+  </programme>
+  <programme start="20261212040000 -0500" stop="20261212050000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">La mesa caliente</title>
+    <sub-title lang="en">La mesa caliente</sub-title>
+    <desc lang="en">Un equipo de mujeres audaces y empoderadas, debate desde diversas perspectivas sobre el entretenimiento, los temas más candentes y controversiales que afectan a la comunidad latina en EE.UU.</desc>
+    <date>2026</date>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002568871/web</url>
+  </programme>
+  <programme start="20261212050000 -0500" stop="20261212053000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">Caso cerrado</title>
+    <sub-title lang="en">Herencia sin derecho</sub-title>
+    <desc lang="en">Yohaly reclama 350 mil dólares de la herencia de su padre, pero él no dejó testamento, su tía Marianela asegura que el dinero no le corresponde porque su hermano nunca la reconoció como hija.</desc>
+    <date>2024</date>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9000857268/web</url>
+  </programme>
+  <programme start="20261212053000 -0500" stop="20261212060000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <sub-title lang="en">Noticias Telemundo en la noche</sub-title>
+    <desc lang="en">Noticias Telemundo en la Noche presenta las últimas noticias de Estados Unidos y el mundo. Arantxa Loizaga trae la información más relevante de todo lo que necesita saber al final del día.</desc>
+    <date>2020</date>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9000092613/web</url>
+  </programme>
+  <programme start="20261212060000 -0500" stop="20261212063000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">Caso cerrado</title>
+    <sub-title lang="en">Muerte famosa</sub-title>
+    <desc lang="en">La abogada Ana María Polo resuelve toda clase problemas y conflictos, investigando cada uno de ellos para encontrar la mejor solución, viéndose envuelta en algunas ocasiones en las escandalosas batall...</desc>
+    <date>2023</date>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002568487/web</url>
+  </programme>
+  <programme start="20261212063000 -0500" stop="20261212070000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">Programa pagado</title>
+    <sub-title lang="en">Programa pagado</sub-title>
+    <desc lang="en">Espacio dedicado a la publicidad de productos comerciales patrocinados por diferentes compañías.</desc>
+    <rating>
+      <value>G</value>
+    </rating>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9000088273/web</url>
+  </programme>
+  <programme start="20261212070000 -0500" stop="20261212073000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">Pequeños en la naturaleza</title>
+    <sub-title lang="en">Animales más salvajes de Norteamérica</sub-title>
+    <desc lang="en">Las más curiosas y fascinantes crías de los animales que habitan el planeta superan los desafíos ambientales, establecen estrechas relaciones con sus padres en el reino animal, y aprenden, mientras ju...</desc>
+    <date>2025</date>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002418746/web</url>
+  </programme>
+  <programme start="20261212073000 -0500" stop="20261212080000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">Earth Odyssey with Dylan Dreyer</title>
+    <sub-title lang="en">Los auténticos tesoros de Australia</sub-title>
+    <desc lang="en">Australia alberga criaturas extraordinarias como el demonio de Tasmania, los zorros voladores rojos, tortugas marinas migratorias y una astuta jibia gigante experta en camuflaje.</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Action &amp; Adventure</category>
+    <category lang="en">Adventure</category>
+    <episode-num system="xmltv_ns">7.2.</episode-num>
+    <episode-num system="onscreen">S08E03</episode-num>
+    <date>2025</date>
+    <icon src="https://www.tvguide.com/a/img/catalog/provider/2/13/2-562b0f413ee9688b7f7bef5c6af0572c.jpg" />
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002418754/web</url>
+  </programme>
+  <programme start="20261212080000 -0500" stop="20261212083000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">Harlem Globetrotters: Play It Forward</title>
+    <sub-title lang="en">El estado jardín</sub-title>
+    <desc lang="en">Hotshot y Cheese fomentan la alfabetización en Harlem; Hammer comparte su inspiradora experiencia sobre una lesión infantil; también, los Trotamundos van a una pista de hielo en Chicago.</desc>
+    <category lang="en">Reality</category>
+    <category lang="en">Reality-TV</category>
+    <episode-num system="xmltv_ns">0.10.</episode-num>
+    <episode-num system="onscreen">S01E11</episode-num>
+    <date>2023</date>
+    <icon src="https://www.tvguide.com/a/img/catalog/provider/2/2/2-9e0f5287e464bedbec00bcdf8dc97ed5.jpg" />
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002568486/web</url>
+  </programme>
+  <programme start="20261212083000 -0500" stop="20261212090000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">Explorando Estados Unidos</title>
+    <sub-title lang="en">Un país unido</sub-title>
+    <desc lang="en">Kelsey Grammer viaja por todo el país celebrando la historia estadounidense, explorando las personas, lugares e ideas que dieron forma a nuestra nación.</desc>
+    <date>2026</date>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002495539/web</url>
+  </programme>
+  <programme start="20261212090000 -0500" stop="20261212093000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">Mutual of Omaha's Reino Animal: Protegiendo La Naturaleza</title>
+    <sub-title lang="en">El misteriosos mundo del pez sierra</sub-title>
+    <desc lang="en">Peter y la Dra. Rae viajan a Cabo Cañaveral, Florida, para ayudar a salvar a los peces sierra, una especie en peligro crítico de extinción.</desc>
+    <date>2025</date>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9001739452/web</url>
+  </programme>
+  <programme start="20261212093000 -0500" stop="20261212095500 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">Fútbol Estelar</title>
+    <sub-title lang="en">Fútbol Estelar</sub-title>
+    <desc lang="en">La transmisión de partidos exclusivos de la Liga MX.</desc>
+    <date>2026</date>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002280043/web</url>
+  </programme>
+  <programme start="20261212095500 -0500" stop="20261212120000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">Fútbol de Inglaterra</title>
+    <sub-title lang="en">Fútbol de Inglaterra</sub-title>
+    <desc lang="en">Leeds United vs Liverpool desde Anfield</desc>
+    <date>2026</date>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002568811/web</url>
+  </programme>
+  <programme start="20261212120000 -0500" stop="20261212143000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">Fútbol de Inglaterra</title>
+    <sub-title lang="en">Fútbol de Inglaterra</sub-title>
+    <desc lang="en">Chelsea vs Manchester City desde Etihad Stadium</desc>
+    <date>2026</date>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002568708/web</url>
+  </programme>
+  <programme start="20261212143000 -0500" stop="20261212170000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">Fútbol de Italia Serie A</title>
+    <sub-title lang="en">Fútbol de Italia Serie A</sub-title>
+    <desc lang="en">Bologna vs Como desde Stadio Giuseppe Sinigaglia</desc>
+    <date>2026</date>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002572056/web</url>
+  </programme>
+  <programme start="20261212170000 -0500" stop="20261212180000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">Acércate a Rocio</title>
+    <sub-title lang="en">Acércate a Rocio</sub-title>
+    <desc lang="en">La presentadora Rocío Sánchez Azuara nos sorprende con casos e historias impactantes y estremecedoras, los temas son controversiales y algunas veces divertidos.</desc>
+    <date>2022</date>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9000093438/web</url>
+  </programme>
+  <programme start="20261212180000 -0500" stop="20261212183000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">Caso cerrado</title>
+    <sub-title lang="en">Hijastro estafador</sub-title>
+    <desc lang="en">El hijastro de 10 años de un hombre, le roba los datos de la tarjeta de su trabajo y gasta 50 mil dólares en un casino "online"; como consecuencia, el padrastro se queda sin empleo.</desc>
+    <date>2023</date>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002568492/web</url>
+  </programme>
+  <programme start="20261212183000 -0500" stop="20261212190000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">Noticias Telemundo Fin de semana</title>
+    <sub-title lang="en">Noticias Telemundo Fin de semana</sub-title>
+    <desc lang="en">Noticias Telemundo Fin de Semana es la fuente de información más confiable de la comunidad hispana en los Estados Unidos, su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+    <date>2014</date>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9000090695/web</url>
+  </programme>
+  <programme start="20261212190000 -0500" stop="20261212210000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">Los presentadores de noticias y corresponsales de NBC contribuyen a informes de investigación, noticias de último momento, perfiles de los principales protagonistas de las noticias que exploran evento...</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Suspense</category>
+    <category lang="en">Crime</category>
+    <category lang="en">News</category>
+    <date>1992</date>
+    <icon src="https://www.tvguide.com/a/img/catalog/provider/2/13/2-8fab3e5adf7ed9654d487ce8c8e32ca0.jpg" />
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9000088299/web</url>
+  </programme>
+  <programme start="20261212210000 -0500" stop="20261212230000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">The Nativity Story</title>
+    <desc lang="en">Tras descubrir que su esposa está embarazada, José reconsidera calladamente terminar la relación hasta que un ángel se le aparece y lo convence de seguir adelante, después a comprometerse con ella y c...</desc>
+    <category lang="en">Action &amp; Adventure</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Romance</category>
+    <category lang="en">Family</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">History</category>
+    <date>2006</date>
+    <icon src="https://www.tvguide.com/a/img/catalog/provider/2/13/2-499a628496a05f7d8b20a00ec90b1a11.jpg" />
+    <rating>
+      <value>PG</value>
+    </rating>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9000395467/web</url>
+  </programme>
+  <programme start="20261212230000 -0500" stop="20261212233000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">Noticias Telemundo Fin de semana</title>
+    <sub-title lang="en">Noticias Telemundo Fin de semana</sub-title>
+    <desc lang="en">Noticias Telemundo Fin de Semana es la fuente de información más confiable de la comunidad hispana en los Estados Unidos, su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+    <date>2014</date>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9000090695/web</url>
+  </programme>
+  <programme start="20261212233000 -0500" stop="20261213000000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">Noticias Telemundo Fin de semana</title>
+    <sub-title lang="en">Noticias Telemundo Fin de semana</sub-title>
+    <desc lang="en">Noticias Telemundo Fin de Semana es la fuente de información más confiable de la comunidad hispana en los Estados Unidos, su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+    <date>2014</date>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9000090695/web</url>
+  </programme>
+  <programme start="20261213000000 -0500" stop="20261213003000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">El Pelotazo</title>
+    <sub-title lang="en">Season 1 Episode 638</sub-title>
+    <desc lang="en">La nueva y refrescante apuesta de Telemundo Deportes: cobertura completa de los mejores eventos, invitados y mucha polémica; el seguimiento detallado de equipos, jugadores y partidos más destacados.</desc>
+    <date>2026</date>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002572023/web</url>
+  </programme>
+  <programme start="20261213003000 -0500" stop="20261213013000 -0500" channel="tvguide.9200011927.telemundo">
+    <title lang="en">El Doctor del Pueblo</title>
+    <sub-title lang="en">El Doctor del Pueblo</sub-title>
+    <desc lang="en">Serie basada en la vida y los milagros del Dr. José Gregorio Hernández, un médico que donó su tiempo y sus recursos al tratamiento de pacientes de bajos recursos, antes de ser beatificado por el Papa...</desc>
+    <date>2023</date>
+    <url>https://backend.tvguide.com/tvschedules/tvguide/programdetails/9002278321/web</url>
   </programme>
 </tv>
